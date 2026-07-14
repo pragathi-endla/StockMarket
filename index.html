@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stock Market Dashboard</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>📈 Stock Market Dashboard</h1>
+        <p>Real-Time Stock Information</p>
+    </header>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="symbol"
+            placeholder="Enter Stock Symbol (AAPL)"
+        >
+        <button onclick="getStock()">
+            Search
+        </button>
+    </div>
+
+    <div class="loader" id="loader">
+        Loading...
+    </div>
+
+    <div class="stock-card" id="stockCard">
+
+        <h2 id="companyName">Company Name</h2>
+
+        <div class="stock-grid">
+
+            <div class="info-box">
+                <h3>Price</h3>
+                <p id="price">-</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Change</h3>
+                <p id="change">-</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Volume</h3>
+                <p id="volume">-</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Previous Close</h3>
+                <p id="prevClose">-</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="chart-container">
+
+        <canvas id="stockChart"></canvas>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
